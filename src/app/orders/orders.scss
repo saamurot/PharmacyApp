@@ -1,0 +1,64 @@
+.orders-container {
+  padding: 20px;
+
+  h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .order-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  .patient-name {
+    font-weight: bold;
+    color: #333;
+  }
+
+  .order-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #fff;
+
+    &.status-new-order {
+      background-color: #007bff;
+    }
+
+    &.status-process-requested {
+      background-color: #ffc107;
+    }
+
+    &.status-processing {
+      background-color: #17a2b8;
+    }
+
+    &.status-packed {
+      background-color: #28a745;
+    }
+
+    &.status-order-picked-up {
+      background-color: #6c757d;
+    }
+  }
+}

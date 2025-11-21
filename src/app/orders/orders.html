@@ -1,0 +1,11 @@
+<div class="orders-container">
+  <h2>Today's Orders</h2>
+  <ul class="order-list">
+    <li *ngFor="let order of orders" [routerLink]="['/order', order.id]">
+      <div class="order-item">
+        <span class="patient-name">{{ order.patientName }}</span>
+        <span class="order-status">{{ order.status }}</span>
+      </div>
+    </li>
+  </ul>
+</div>
