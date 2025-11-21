@@ -1,0 +1,79 @@
+.order-details-container {
+  padding: 20px;
+  background-color: #fff;
+
+  h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .order-info {
+    margin-bottom: 20px;
+
+    p {
+      margin: 5px 0;
+    }
+
+    .status-new-order { color: #007bff; }
+    .status-process-requested { color: #ffc107; }
+    .status-processing { color: #17a2b8; }
+    .status-packed { color: #28a745; }
+    .status-order-picked-up { color: #6c757d; }
+    .status-cancelled { color: #dc3545; }
+  }
+
+  .prescription-container {
+    margin-bottom: 20px;
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+  }
+
+  .actions {
+    margin-bottom: 20px;
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      color: #fff;
+      cursor: pointer;
+      margin-right: 10px;
+      transition: background-color 0.3s;
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+
+    button:nth-child(1) { background-color: #007bff; }
+    button:nth-child(2) { background-color: #17a2b8; }
+    button:nth-child(3) { background-color: #28a745; }
+    button:nth-child(4) { background-color: #6c757d; }
+  }
+
+  .final-status {
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+
+  .back-button {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: transparent;
+    cursor: pointer;
+  }
+}

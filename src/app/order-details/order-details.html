@@ -1,0 +1,28 @@
+<div class="order-details-container" *ngIf="order">
+  <h2>Order #{{ order.id }}</h2>
+  <div class="order-info">
+    <p><strong>Patient:</strong> {{ order.patientName }}</p>
+    <p><strong>Status:</strong> <span class="status-{{ order.status | lowercase | replace:' ':'-' }}">{{ order.status }}</span></p>
+  </div>
+
+  <div class="prescription-container">
+    <h3>Prescription</h3>
+    <img [src]="order.prescription" alt="Prescription for {{ order.patientName }}">
+  </div>
+
+  <div class="actions">
+    <button *ngIf="order.status === 'New Order'" (click)="updateStatus('Process Requested')">Request Permission</button>
+    <button *ngIf="order.status === 'Process Requested'" (click)="updateStatus('Processing')">Process Order</button>
+    <button *ngIf="order.status === 'Processing'" (click)="updateStatus('Packed')">Mark as Packed</button>
+    <button *ngIf="order.status === 'Packed'" (click)="updateStatus('Order Picked Up')">Hand over to Delivery</button>
+  </div>
+
+  <div *ngIf="order.status === 'Order Picked Up'" class="final-status">
+    <p>Order picked up for delivery.</p>
+  </div>
+  <div *ngIf="order.status === 'Cancelled'" class="final-status">
+    <p>Order cancelled.</p>
+  </div>
+
+  <button class="back-button" (click)="goBack()">Back to Orders</button>
+</div>
